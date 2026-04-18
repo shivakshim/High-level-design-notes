@@ -125,8 +125,8 @@ Legend: 🟡 Learn deep / ⚪ Optional
 ## ⚙️ Core Concepts
 Legend: 🟢 Must do
 
-- [x] Scalability
-- [x] Availability
+- [x] [[1️⃣ Scalability Concepts]]
+- [x] Availab
 - [x] CAP Theorem
 - [ ] Consistent Hashing
 - [ ] SPOF (Single Point of Failure)
